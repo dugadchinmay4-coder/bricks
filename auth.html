@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in or create an account with Shree R.C. Bhandari Bricks.">
+    <title>Account | Shree R.C. Bhandari Bricks</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <main class="auth-shell">
+        <a class="back-link" href="/">&larr; Back to website</a>
+        <section class="auth-card" aria-labelledby="authTitle">
+            <img src="images/bricks.jpg" alt="Shree R.C. Bhandari Bricks logo" class="auth-logo">
+            <h1 id="authTitle">Welcome</h1>
+            <p class="auth-subtitle">Sign in to chat with us, or create your account.</p>
+            <div class="auth-tabs" role="tablist" aria-label="Account options">
+                <button id="loginTab" class="active" type="button" role="tab" aria-selected="true">Login</button>
+                <button id="registerTab" type="button" role="tab" aria-selected="false">Register</button>
+            </div>
+            <form id="loginForm" class="auth-form" novalidate>
+                <label for="loginEmail">Email address</label>
+                <input id="loginEmail" type="email" autocomplete="email" required>
+                <label for="loginPassword">Password</label>
+                <input id="loginPassword" type="password" autocomplete="current-password" minlength="8" required>
+                <button type="submit">Login</button>
+            </form>
+            <form id="registerForm" class="auth-form" novalidate hidden>
+                <label for="registerName">Full name</label>
+                <input id="registerName" type="text" autocomplete="name" maxlength="50" required>
+                <label for="registerEmail">Email address</label>
+                <input id="registerEmail" type="email" autocomplete="email" required>
+                <label for="registerPassword">Password</label>
+                <input id="registerPassword" type="password" autocomplete="new-password" minlength="8" required>
+                <label for="confirmPassword">Confirm password</label>
+                <input id="confirmPassword" type="password" autocomplete="new-password" minlength="8" required>
+                <button type="submit">Create Account</button>
+            </form>
+            <p id="authStatus" class="auth-status" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+    <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="description" content="Premium clay bricks and building materials supplied across Nashik by Shree R.C. Bhandari Bricks.">
+
+    <title>Shree R.C.Bhandari Bricks Manufacturing & Building Material Supply</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <a class="logo" href="#home" aria-label="Shree R.C. Bhandari Bricks home">
+                <img src="images/bricks.jpg" alt="Brick Logo">
+                <h2>Shree R.C. Bhandari Bricks</h2>
+            </a>
+            <button class="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+            <ul id="primary-menu" class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li id="accountNav"><a href="/auth">Login / Register</a></li>
+                <li id="logoutNav" hidden><button id="logoutButton" class="nav-logout" type="button">Logout</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Quality Bricks for Strong Construction</h1>
+
+            <p>
+                We manufacture premium quality clay bricks and supply building
+                materials for residential, commercial and industrial projects.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#products" class="btn">View Products</a>
+                <a href="#contact" class="btn btn-outline">Get a Quote</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Welcome to Shree R.C.Bhandari Bricks Manufacturing & Building Material Supply.
+            We manufacture high-quality clay bricks using advanced production
+            methods and supply reliable building materials at affordable prices.
+            Customer satisfaction and product quality are our highest priorities.
+        </p>
+
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products">
+
+        <h2>Our Products</h2>
+
+        <div class="product-container">
+
+            <div class="card">
+
+                <img src="images/brick1.jpg" alt="9X4X3 Brick">
+
+                <h3>9 × 4 × 3 Inch Brick</h3>
+
+                <p>
+                    High-strength clay brick suitable for residential
+                    construction and boundary walls.
+                </p>
+
+                <button class="enquire-btn" type="button" data-product="9 × 4 × 3 Inch Brick">Enquire about this brick</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="images/brick2.jpg" alt="9X6X4 Brick">
+
+                <h3>9 × 6 × 4 Inch Brick</h3>
+
+                <p>
+                    Heavy-duty brick for commercial and industrial
+                    construction projects.
+                </p>
+
+                <button class="enquire-btn" type="button" data-product="9 × 6 × 4 Inch Brick">Enquire about this brick</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Building Materials -->
+    <section class="materials">
+
+        <h2>Building Materials We Supply</h2>
+
+        <ul>
+            <li><span>Sand</span><button class="text-link enquire-btn" type="button" data-product="Sand">Request a quote</button></li>
+            <li><span>Crushed Stone (Aggregate)</span><button class="text-link enquire-btn" type="button" data-product="Crushed Stone (Aggregate)">Request a quote</button></li>
+        </ul>
+
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features">
+
+        <h2>Why Choose Us?</h2>
+
+        <div class="feature-box">
+
+            <div>
+                <h3>Premium Quality</h3>
+                <p>Manufactured using quality clay.</p>
+            </div>
+
+            <div>
+                <h3>Fast Delivery</h3>
+                <p>On-time delivery to every customer.</p>
+            </div>
+
+            <div>
+                <h3>Affordable Price</h3>
+                <p>Competitive prices with excellent quality.</p>
+            </div>
+
+            <div>
+                <h3>Trusted Service</h3>
+                <p>Reliable products for every construction project.</p>
+            </div>
+
+        </div>
+
+    </section>
+        
+    <section class="factory">
+
+    <h2>Our Brick Manufacturing Yard</h2>
+
+    <img src="images/factory.jpg" alt="Brick Factory">
+
+    <p>
+        Our brick yard manufactures premium quality clay bricks using
+        traditional methods and modern quality standards.
+    </p>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p class="contact-intro">Tell us what you need and we will open WhatsApp with your inquiry ready to send.</p>
+
+        <form id="contactForm" novalidate>
+
+        <input
+            id="name"
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            maxlength="50"
+            required>
+
+        <input
+            id="email"
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            maxlength="100"
+            required>
+
+        <input 
+            id="phone"
+            type="tel"
+            name="phone"
+            placeholder="Mobile Number"
+            inputmode="numeric"
+            maxlength="10"
+            required>
+
+        <textarea
+            id="message"
+            rows="5"
+            name="message"
+            placeholder="Your Message"
+            maxlength="500"
+            required></textarea>
+
+            <button type="submit">Send Inquiry on WhatsApp</button>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <aside class="chat-widget" aria-label="Brick assistant">
+        <button id="chatToggle" class="chat-toggle" type="button" aria-expanded="false" aria-controls="chatPanel">Chat with us</button>
+        <section id="chatPanel" class="chat-panel" hidden>
+            <div class="chat-header">
+                <div><strong>Brick Assistant</strong><span>Quick answers for your project</span></div>
+                <button id="chatClose" type="button" aria-label="Close chat">&times;</button>
+            </div>
+            <div id="chatMessages" class="chat-messages" aria-live="polite">
+                <p class="chat-message assistant">Hello! Ask about our bricks, sand, aggregate or how to request a quote.</p>
+            </div>
+            <form id="chatForm" class="chat-form">
+                <label class="sr-only" for="chatInput">Ask a question</label>
+                <input id="chatInput" type="text" maxlength="1200" placeholder="Type your question..." required>
+                <button type="submit">Send</button>
+            </form>
+            <p id="chatNotice" class="chat-notice"></p>
+        </section>
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Shree R.C.Bhandari Bricks Manufacturing & Building Material Supply</h3>
+
+        <p>📍 Nashik, Maharashtra</p>
+
+        <p>📞 <a href="tel:+919226341994">+91 9226341994</a> (Nashik only)</p>
+
+        <p>Email: <a href="mailto:sachinbhandari14.sb@gmail.com">sachinbhandari14.sb@gmail.com</a></p>
+
+        <p>© <span id="currentYear">2026</span> All Rights Reserved.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
